@@ -1,0 +1,8 @@
+## All proprietary files from this list, unless pinned and noted otherwise, are
+## from RPFlip.20250501.115911
+
+# Controller firmware
+vendor/firmware/mcuapp_firmware.bin
+
+# Sensors
+vendor/etc/sensors/config/kona_hdk_icm4x6xx_0.json
