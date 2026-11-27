@@ -1,5 +1,13 @@
 ## All proprietary files from this list, unless pinned and noted otherwise, are
-## from RPFlip.20250501.115911
+## from RPFlip.20260725.130759
+
+# Bootloader (RPFlip2) - from RPFlip.20250501.115911
+./xbl.elf:odm/etc/firmware/mdss_dsi_ch13726a_amoled_video/xbl.img|d9a252446bbc02f114a764a70c2f69dd283292af
+./xbl_config.elf:odm/etc/firmware/mdss_dsi_ch13726a_amoled_video/xbl_config.img|24ecdb0350165897494cbfe751dd385b03baf628
+
+# Bootloader (RPFlip2H)
+./xbl.elf:odm/etc/firmware/mdss_dsi_vtdr6130_visionox_cog_cmd/xbl.img|d01e91c1823fcb2ca1e130bfede5ac948e8e9433
+./xbl_config.elf:odm/etc/firmware/mdss_dsi_vtdr6130_visionox_cog_cmd/xbl_config.img|bc608e9d1f8de04e0defab53a02b5df893654786
 
 # Controller firmware
 vendor/firmware/mcuapp_firmware.bin

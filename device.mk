@@ -13,7 +13,8 @@ PRODUCT_COPY_FILES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
-    Frameworks-RPFlip2-Overlay
+    Frameworks-RPFlip2-Overlay \
+    Settings-RPFlip2-Overlay
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
